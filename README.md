@@ -19,8 +19,8 @@ mvn test
 
 ## CI/CD
 
-Here is the CI/CD raport: [CICD.md](CICD.md).
+Here is the CI/CD raport: [CICD.md](Documentation/CICD.md).
 
 ## Docker
 
-Here is the Docker raport: [Docker.md](Docker.md).
+Here is the Docker raport: [Docker.md](Documentation/Docker.md).
